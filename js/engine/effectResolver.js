@@ -783,6 +783,10 @@
       // ダウンしているリーダーも数える（PROVISIONAL、ruleConfig.js affiliationPolicy）。
       return EffectFactories.countOwnLeadersWithAffiliation(state, ctx, amountSpec.affiliation) * amountSpec.per;
     }
+    if (amountSpec && amountSpec.type === 'OVERKILL_MULTIPLE') {
+      // レボリューションアーツ「オーバーキルX：…Xの倍のダメージ」。Xはこのアタックの余ったダメージ（ctx.overkillAmount）
+      return Math.max(0, (ctx.overkillAmount || 0) * (amountSpec.times || 1));
+    }
     if (amountSpec && amountSpec.type === 'DERIVED_AMOUNT') {
       if (amountSpec.source === 'LAST_DISTRIBUTED_HEAL_TOTAL') {
         return (ctx.derivedValues && ctx.derivedValues.lastDistributedHealTotal) || 0;
