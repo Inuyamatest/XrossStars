@@ -239,13 +239,15 @@
         if (e.condition && !e.condition(state, ctx)) return;
         var a = e.action;
         if (a.type === 'DAMAGE') {
-          if (typeof a.amount !== 'number' || !e.target) return;
+          var amt = a.amount;
+          if (amt && amt.type === 'OVERKILL_MULTIPLE') amt = Math.max(0, (ctx.overkillAmount || 0) * (amt.times || 1)); // レボリューションアーツ
+          if (typeof amt !== 'number' || !e.target) return;
           (e.target(state, ctx) || []).forEach(function (ref) {
             if (ref.playerId !== oppId) return;
             var l = opp.leaders[ref.leaderIndex];
             if (!l || l.isDown) return;
             var hp = hpOf(l);
-            value += Math.min(a.amount, hp) * TUNE.chipWeight + (a.amount >= hp ? 150 : 0);
+            value += Math.min(amt, hp) * TUNE.chipWeight + (amt >= hp ? 150 : 0);
           });
         } else if (a.type === 'DRAW') {
           value += (typeof a.amount === 'number' ? a.amount : 1) * 8;

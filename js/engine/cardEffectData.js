@@ -1925,6 +1925,15 @@
     'BP05-072': [E({ trigger: 'ATTACK_BOOST', modifier: { type: 'DAMAGE_BONUS', amount: 50 } }), E({ trigger: 'AFTER_ATTACK', target: F.makeSingleOtherOpponentLeaderTarget(), action: { type: 'DAMAGE', amount: 10 } })],
     // BP05-034 ジャンプスケア（アタック, 黄, cost1, リーダー：神成きゅぴ (IGV)） … 一斧両断と同じ
     'BP05-034': [E({ trigger: 'AFTER_ATTACK', condition: F.makeOverkillAmountCondition({ operator: 'GTE', amount: 10 }), target: F.makeSingleOtherOpponentLeaderTarget(), action: { type: 'DAMAGE', amount: 30 } })],
+    // DC01-016 レボリューションアーツ（アタック, 黄, cost1, ACE）："〖アタックする〗 〖アタック後〗オーバーキルX：
+    //  対戦相手の他のリーダー1体にXの倍のダメージ。"（余ったダメージXの2倍。Xが0なら何も起きない）
+    'DC01-016': [E({ trigger: 'AFTER_ATTACK', condition: F.makeOverkillAmountCondition({ operator: 'GTE', amount: 1 }), target: F.makeSingleOtherOpponentLeaderTarget(), action: { type: 'DAMAGE', amount: { type: 'OVERKILL_MULTIPLE', times: 2 } } })],
+    // DC01-033 ヘイトリッドレイン（メモリア, 緑, cost1, ACE）："〖プレイ時〗対戦相手は手札を1枚捨てる。
+    //  〖アタック強化〗次のアタックのダメージ+20。エコー"（エコーはKEYWORDS）
+    'DC01-033': [
+      E({ trigger: 'ON_PLAY', action: { type: 'DISCARD_HAND', who: 'OPPONENT', amount: 1 } }),
+      E({ trigger: 'ATTACK_BOOST', modifier: { type: 'DAMAGE_BONUS', amount: 20 } }),
+    ],
     // BP05-037 バックワードショット（アタック, 黄, cost1, リーダー：Ras (IGV)） … うるパーンチッ！と同じ
     'BP05-037': [E({ trigger: 'AFTER_ATTACK', condition: F.makeOverkillAmountCondition({ operator: 'GTE', amount: 30 }), target: F.makeSingleOtherOpponentLeaderTarget(), action: { type: 'DAMAGE', amount: 50 } })],
     // BP05-041 コールドスモーカー（アタック, 緑, cost1, リーダー：Arya Kuroha） … 巧みな裏取りと同じ
@@ -2056,6 +2065,7 @@
   //   （effectResolver.js isFreeBySameNameRule）
   var KEYWORDS = {
     'BP05-059': ['ECHO'], // 魔王再臨
+    'DC01-033': ['ECHO'], // ヘイトリッドレイン
     'BP05-066': ['ECHO'], // ハセシンの刑執行
     'BP04-045': ['ECHO'], // エリートコマンダー
     'BP04-052': ['ECHO'], // ダイナミックデュオ
