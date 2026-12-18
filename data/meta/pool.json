@@ -1,5 +1,621 @@
 [
  {
+  "id": "p-shadow-shield",
+  "name": "影アナイアレーション v2 盾型",
+  "origin": "claude",
+  "leaders": [
+   "BP05-L02",
+   "BP05-L11",
+   "BP05-L14",
+   "BP01-008"
+  ],
+  "cards": [
+   {
+    "cardNumber": "BP04-038",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP05-049",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP05-064",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP05-036",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP05-070",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP05-042",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP05-059",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP01-081",
+    "count": 2
+   },
+   {
+    "cardNumber": "ST01-009",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP03-032",
+    "count": 2
+   },
+   {
+    "cardNumber": "BP05-021",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP01-070",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP01-034",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP01-036",
+    "count": 2
+   }
+  ],
+  "tactics": [
+   "BP04-073",
+   "BP01-095",
+   "BP02-079",
+   "BP03-074",
+   "BP04-078"
+  ]
+ },
+ {
+  "id": "p-shadow-smoke~56135099",
+  "name": "影アナイアレーション v2 スモーク型 改2",
+  "origin": "auto",
+  "parent": "影アナイアレーション v2 スモーク型",
+  "change": "タクティクス：ヒーリングオーブ → ライトシールド",
+  "leaders": [
+   "BP05-L02",
+   "BP05-L11",
+   "BP05-L14",
+   "BP01-008"
+  ],
+  "cards": [
+   {
+    "cardNumber": "BP04-038",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP05-049",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP05-064",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP05-036",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP05-070",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP05-042",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP05-059",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP01-081",
+    "count": 2
+   },
+   {
+    "cardNumber": "ST01-009",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP03-032",
+    "count": 2
+   },
+   {
+    "cardNumber": "BP05-021",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP01-070",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP01-034",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP01-036",
+    "count": 2
+   }
+  ],
+  "tactics": [
+   "BP04-073",
+   "BP05-076",
+   "ST02-023",
+   "BP03-074",
+   "BP05-078"
+  ]
+ },
+ {
+  "id": "p-shadow-v2~66461946",
+  "name": "影アナイアレーション v2 改2",
+  "origin": "auto",
+  "parent": "影アナイアレーション v2",
+  "change": "タクティクス：救急キット → ライトシールド",
+  "leaders": [
+   "BP05-L02",
+   "BP05-L11",
+   "BP05-L14",
+   "BP01-008"
+  ],
+  "cards": [
+   {
+    "cardNumber": "BP04-038",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP05-049",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP05-064",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP05-036",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP05-070",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP05-042",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP05-059",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP01-081",
+    "count": 2
+   },
+   {
+    "cardNumber": "ST01-009",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP03-032",
+    "count": 2
+   },
+   {
+    "cardNumber": "BP05-021",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP01-070",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP01-034",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP01-036",
+    "count": 2
+   }
+  ],
+  "tactics": [
+   "BP01-092",
+   "BP03-074",
+   "BP02-079",
+   "BP04-073",
+   "ST01-023"
+  ]
+ },
+ {
+  "id": "p-shadow-shield~49296829",
+  "name": "影アナイアレーション v2 盾型 改2",
+  "origin": "auto",
+  "parent": "影アナイアレーション v2 盾型",
+  "change": "鬼の猛追×2 → パン売りの少女×2",
+  "leaders": [
+   "BP05-L02",
+   "BP05-L11",
+   "BP05-L14",
+   "BP01-008"
+  ],
+  "cards": [
+   {
+    "cardNumber": "BP01-034",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP01-036",
+    "count": 2
+   },
+   {
+    "cardNumber": "BP01-070",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP01-081",
+    "count": 2
+   },
+   {
+    "cardNumber": "BP04-033",
+    "count": 2
+   },
+   {
+    "cardNumber": "BP04-038",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP05-021",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP05-036",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP05-042",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP05-049",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP05-059",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP05-064",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP05-070",
+    "count": 4
+   },
+   {
+    "cardNumber": "ST01-009",
+    "count": 4
+   }
+  ],
+  "tactics": [
+   "BP04-073",
+   "BP01-095",
+   "BP02-079",
+   "BP03-074",
+   "BP04-078"
+  ]
+ },
+ {
+  "id": "p-shadow-moka",
+  "name": "影アナイアレーション（もか）",
+  "origin": "claude",
+  "leaders": [
+   "BP05-L02",
+   "BP02-009",
+   "BP05-L14",
+   "BP01-008"
+  ],
+  "cards": [
+   {
+    "cardNumber": "BP04-038",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP05-049",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP02-062",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP02-034",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP05-070",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP05-042",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP05-059",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP01-081",
+    "count": 2
+   },
+   {
+    "cardNumber": "ST01-009",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP03-032",
+    "count": 2
+   },
+   {
+    "cardNumber": "BP05-021",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP01-070",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP01-034",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP01-036",
+    "count": 2
+   }
+  ],
+  "tactics": [
+   "BP01-092",
+   "BP03-074",
+   "BP02-079",
+   "BP04-073",
+   "BP03-073"
+  ]
+ },
+ {
+  "id": "p-shadow-v2",
+  "name": "影アナイアレーション v2",
+  "origin": "claude",
+  "leaders": [
+   "BP05-L02",
+   "BP05-L11",
+   "BP05-L14",
+   "BP01-008"
+  ],
+  "cards": [
+   {
+    "cardNumber": "BP04-038",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP05-049",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP05-064",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP05-036",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP05-070",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP05-042",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP05-059",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP01-081",
+    "count": 2
+   },
+   {
+    "cardNumber": "ST01-009",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP03-032",
+    "count": 2
+   },
+   {
+    "cardNumber": "BP05-021",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP01-070",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP01-034",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP01-036",
+    "count": 2
+   }
+  ],
+  "tactics": [
+   "BP01-092",
+   "BP03-074",
+   "BP02-079",
+   "BP04-073",
+   "BP03-073"
+  ]
+ },
+ {
+  "id": "p-shadow-smoke",
+  "name": "影アナイアレーション v2 スモーク型",
+  "origin": "claude",
+  "leaders": [
+   "BP05-L02",
+   "BP05-L11",
+   "BP05-L14",
+   "BP01-008"
+  ],
+  "cards": [
+   {
+    "cardNumber": "BP04-038",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP05-049",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP05-064",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP05-036",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP05-070",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP05-042",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP05-059",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP01-081",
+    "count": 2
+   },
+   {
+    "cardNumber": "ST01-009",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP03-032",
+    "count": 2
+   },
+   {
+    "cardNumber": "BP05-021",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP01-070",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP01-034",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP01-036",
+    "count": 2
+   }
+  ],
+  "tactics": [
+   "BP04-073",
+   "BP05-076",
+   "BP02-079",
+   "BP03-074",
+   "BP05-078"
+  ]
+ },
+ {
+  "id": "p-shadow-shield~50549223",
+  "name": "影アナイアレーション v2 盾型 改3",
+  "origin": "auto",
+  "parent": "影アナイアレーション v2 盾型",
+  "change": "喧嘩上等×2 → 登頂成功×2",
+  "leaders": [
+   "BP05-L02",
+   "BP05-L11",
+   "BP05-L14",
+   "BP01-008"
+  ],
+  "cards": [
+   {
+    "cardNumber": "BP01-034",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP01-036",
+    "count": 2
+   },
+   {
+    "cardNumber": "BP01-070",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP03-032",
+    "count": 2
+   },
+   {
+    "cardNumber": "BP04-038",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP05-021",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP05-036",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP05-042",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP05-049",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP05-059",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP05-064",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP05-070",
+    "count": 4
+   },
+   {
+    "cardNumber": "ST01-009",
+    "count": 4
+   },
+   {
+    "cardNumber": "ST01-017",
+    "count": 2
+   }
+  ],
+  "tactics": [
+   "BP04-073",
+   "BP01-095",
+   "BP02-079",
+   "BP03-074",
+   "BP04-078"
+  ]
+ },
+ {
   "id": "p-shadow-smoke~11404098",
   "name": "影アナイアレーション v2 スモーク型 改6",
   "origin": "auto",
@@ -238,632 +854,6 @@
   ]
  },
  {
-  "id": "p-shadow-smoke~36412956",
-  "name": "影アナイアレーション v2 スモーク型 改3",
-  "origin": "auto",
-  "parent": "影アナイアレーション v2 スモーク型 改2",
-  "change": "タクティクス：ヒーリングオーブ → ライトシールド ／ ブライトホーリー×2 → ステークアウト×2",
-  "leaders": [
-   "BP05-L02",
-   "BP05-L11",
-   "BP05-L14",
-   "BP01-008"
-  ],
-  "cards": [
-   {
-    "cardNumber": "AN01-005",
-    "count": 2
-   },
-   {
-    "cardNumber": "BP01-034",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP01-036",
-    "count": 2
-   },
-   {
-    "cardNumber": "BP01-070",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP01-081",
-    "count": 2
-   },
-   {
-    "cardNumber": "BP03-032",
-    "count": 2
-   },
-   {
-    "cardNumber": "BP04-038",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP05-021",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP05-036",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP05-042",
-    "count": 2
-   },
-   {
-    "cardNumber": "BP05-049",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP05-059",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP05-064",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP05-070",
-    "count": 4
-   },
-   {
-    "cardNumber": "ST01-009",
-    "count": 4
-   }
-  ],
-  "tactics": [
-   "BP04-073",
-   "BP05-076",
-   "ST02-023",
-   "BP03-074",
-   "BP05-078"
-  ]
- },
- {
-  "id": "p-shadow-shield~49296829",
-  "name": "影アナイアレーション v2 盾型 改2",
-  "origin": "auto",
-  "parent": "影アナイアレーション v2 盾型",
-  "change": "鬼の猛追×2 → パン売りの少女×2",
-  "leaders": [
-   "BP05-L02",
-   "BP05-L11",
-   "BP05-L14",
-   "BP01-008"
-  ],
-  "cards": [
-   {
-    "cardNumber": "BP01-034",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP01-036",
-    "count": 2
-   },
-   {
-    "cardNumber": "BP01-070",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP01-081",
-    "count": 2
-   },
-   {
-    "cardNumber": "BP04-033",
-    "count": 2
-   },
-   {
-    "cardNumber": "BP04-038",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP05-021",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP05-036",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP05-042",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP05-049",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP05-059",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP05-064",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP05-070",
-    "count": 4
-   },
-   {
-    "cardNumber": "ST01-009",
-    "count": 4
-   }
-  ],
-  "tactics": [
-   "BP04-073",
-   "BP01-095",
-   "BP02-079",
-   "BP03-074",
-   "BP04-078"
-  ]
- },
- {
-  "id": "p-shadow-smoke~25583870",
-  "name": "影アナイアレーション v2 スモーク型 改5",
-  "origin": "auto",
-  "parent": "影アナイアレーション v2 スモーク型 改2",
-  "change": "タクティクス：ヒーリングオーブ → ライトシールド ／ 鬼の猛追×2 → クリティカルショット×2",
-  "leaders": [
-   "BP05-L02",
-   "BP05-L11",
-   "BP05-L14",
-   "BP01-008"
-  ],
-  "cards": [
-   {
-    "cardNumber": "BP01-034",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP01-036",
-    "count": 2
-   },
-   {
-    "cardNumber": "BP01-046",
-    "count": 2
-   },
-   {
-    "cardNumber": "BP01-070",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP01-081",
-    "count": 2
-   },
-   {
-    "cardNumber": "BP04-038",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP05-021",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP05-036",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP05-042",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP05-049",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP05-059",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP05-064",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP05-070",
-    "count": 4
-   },
-   {
-    "cardNumber": "ST01-009",
-    "count": 4
-   }
-  ],
-  "tactics": [
-   "BP04-073",
-   "BP05-076",
-   "ST02-023",
-   "BP03-074",
-   "BP05-078"
-  ]
- },
- {
-  "id": "p-shadow-shield~50549223",
-  "name": "影アナイアレーション v2 盾型 改3",
-  "origin": "auto",
-  "parent": "影アナイアレーション v2 盾型",
-  "change": "喧嘩上等×2 → 登頂成功×2",
-  "leaders": [
-   "BP05-L02",
-   "BP05-L11",
-   "BP05-L14",
-   "BP01-008"
-  ],
-  "cards": [
-   {
-    "cardNumber": "BP01-034",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP01-036",
-    "count": 2
-   },
-   {
-    "cardNumber": "BP01-070",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP03-032",
-    "count": 2
-   },
-   {
-    "cardNumber": "BP04-038",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP05-021",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP05-036",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP05-042",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP05-049",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP05-059",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP05-064",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP05-070",
-    "count": 4
-   },
-   {
-    "cardNumber": "ST01-009",
-    "count": 4
-   },
-   {
-    "cardNumber": "ST01-017",
-    "count": 2
-   }
-  ],
-  "tactics": [
-   "BP04-073",
-   "BP01-095",
-   "BP02-079",
-   "BP03-074",
-   "BP04-078"
-  ]
- },
- {
-  "id": "p-shadow-shield",
-  "name": "影アナイアレーション v2 盾型",
-  "origin": "claude",
-  "leaders": [
-   "BP05-L02",
-   "BP05-L11",
-   "BP05-L14",
-   "BP01-008"
-  ],
-  "cards": [
-   {
-    "cardNumber": "BP04-038",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP05-049",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP05-064",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP05-036",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP05-070",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP05-042",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP05-059",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP01-081",
-    "count": 2
-   },
-   {
-    "cardNumber": "ST01-009",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP03-032",
-    "count": 2
-   },
-   {
-    "cardNumber": "BP05-021",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP01-070",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP01-034",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP01-036",
-    "count": 2
-   }
-  ],
-  "tactics": [
-   "BP04-073",
-   "BP01-095",
-   "BP02-079",
-   "BP03-074",
-   "BP04-078"
-  ]
- },
- {
-  "id": "p-shadow-smoke~56135099",
-  "name": "影アナイアレーション v2 スモーク型 改2",
-  "origin": "auto",
-  "parent": "影アナイアレーション v2 スモーク型",
-  "change": "タクティクス：ヒーリングオーブ → ライトシールド",
-  "leaders": [
-   "BP05-L02",
-   "BP05-L11",
-   "BP05-L14",
-   "BP01-008"
-  ],
-  "cards": [
-   {
-    "cardNumber": "BP04-038",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP05-049",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP05-064",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP05-036",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP05-070",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP05-042",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP05-059",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP01-081",
-    "count": 2
-   },
-   {
-    "cardNumber": "ST01-009",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP03-032",
-    "count": 2
-   },
-   {
-    "cardNumber": "BP05-021",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP01-070",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP01-034",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP01-036",
-    "count": 2
-   }
-  ],
-  "tactics": [
-   "BP04-073",
-   "BP05-076",
-   "ST02-023",
-   "BP03-074",
-   "BP05-078"
-  ]
- },
- {
-  "id": "p-shadow-v2~66461946",
-  "name": "影アナイアレーション v2 改2",
-  "origin": "auto",
-  "parent": "影アナイアレーション v2",
-  "change": "タクティクス：救急キット → ライトシールド",
-  "leaders": [
-   "BP05-L02",
-   "BP05-L11",
-   "BP05-L14",
-   "BP01-008"
-  ],
-  "cards": [
-   {
-    "cardNumber": "BP04-038",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP05-049",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP05-064",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP05-036",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP05-070",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP05-042",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP05-059",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP01-081",
-    "count": 2
-   },
-   {
-    "cardNumber": "ST01-009",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP03-032",
-    "count": 2
-   },
-   {
-    "cardNumber": "BP05-021",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP01-070",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP01-034",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP01-036",
-    "count": 2
-   }
-  ],
-  "tactics": [
-   "BP01-092",
-   "BP03-074",
-   "BP02-079",
-   "BP04-073",
-   "ST01-023"
-  ]
- },
- {
-  "id": "p-shadow-smoke~85412159",
-  "name": "影アナイアレーション v2 スモーク型 改1",
-  "origin": "auto",
-  "parent": "影アナイアレーション v2 スモーク型",
-  "change": "喧嘩上等×2 → 大旋風×2",
-  "leaders": [
-   "BP05-L02",
-   "BP05-L11",
-   "BP05-L14",
-   "BP01-008"
-  ],
-  "cards": [
-   {
-    "cardNumber": "BP01-034",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP01-036",
-    "count": 2
-   },
-   {
-    "cardNumber": "BP01-070",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP03-032",
-    "count": 2
-   },
-   {
-    "cardNumber": "BP04-038",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP04-039",
-    "count": 2
-   },
-   {
-    "cardNumber": "BP05-021",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP05-036",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP05-042",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP05-049",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP05-059",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP05-064",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP05-070",
-    "count": 4
-   },
-   {
-    "cardNumber": "ST01-009",
-    "count": 4
-   }
-  ],
-  "tactics": [
-   "BP04-073",
-   "BP05-076",
-   "BP02-079",
-   "BP03-074",
-   "BP05-078"
-  ]
- },
- {
   "id": "p-shadow-shield~65897725",
   "name": "影アナイアレーション v2 盾型 改7",
   "origin": "auto",
@@ -946,87 +936,11 @@
   ]
  },
  {
-  "id": "p-shadow-ren-mea",
-  "name": "影アナイアレーション れん・めあ型（0コスドロー16枚）",
-  "origin": "user",
-  "leaders": [
-   "BP04-005",
-   "BP05-L11",
-   "BP05-L14",
-   "BP02-002"
-  ],
-  "cards": [
-   {
-    "cardNumber": "BP01-036",
-    "count": 2
-   },
-   {
-    "cardNumber": "BP01-046",
-    "count": 2
-   },
-   {
-    "cardNumber": "BP01-081",
-    "count": 2
-   },
-   {
-    "cardNumber": "BP04-038",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP05-042",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP05-059",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP05-064",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP05-070",
-    "count": 4
-   },
-   {
-    "cardNumber": "ST01-009",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP02-049",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP02-021",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP04-027",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP04-055",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP05-036",
-    "count": 4
-   }
-  ],
-  "tactics": [
-   "BP04-073",
-   "BP05-076",
-   "BP03-074",
-   "BP05-078",
-   "BP05-079"
-  ]
- },
- {
-  "id": "p-shadow-shield~19869944",
-  "name": "影アナイアレーション v2 盾型 改8",
+  "id": "p-shadow-smoke~36412956",
+  "name": "影アナイアレーション v2 スモーク型 改3",
   "origin": "auto",
-  "parent": "影アナイアレーション v2 盾型 改1",
-  "change": "強さの証明×2 → インパクトショット×2 ／ 強さの証明×2 → マシンガントーク×2",
+  "parent": "影アナイアレーション v2 スモーク型 改2",
+  "change": "タクティクス：ヒーリングオーブ → ライトシールド ／ ブライトホーリー×2 → ステークアウト×2",
   "leaders": [
    "BP05-L02",
    "BP05-L11",
@@ -1034,6 +948,10 @@
    "BP01-008"
   ],
   "cards": [
+   {
+    "cardNumber": "AN01-005",
+    "count": 2
+   },
    {
     "cardNumber": "BP01-034",
     "count": 4
@@ -1048,10 +966,6 @@
    },
    {
     "cardNumber": "BP01-081",
-    "count": 2
-   },
-   {
-    "cardNumber": "BP02-040",
     "count": 2
    },
    {
@@ -1072,7 +986,7 @@
    },
    {
     "cardNumber": "BP05-042",
-    "count": 4
+    "count": 2
    },
    {
     "cardNumber": "BP05-049",
@@ -1091,26 +1005,26 @@
     "count": 4
    },
    {
-    "cardNumber": "ST02-007",
-    "count": 2
+    "cardNumber": "ST01-009",
+    "count": 4
    }
   ],
   "tactics": [
    "BP04-073",
-   "BP01-095",
-   "BP02-079",
+   "BP05-076",
+   "ST02-023",
    "BP03-074",
-   "BP04-078"
+   "BP05-078"
   ]
  },
  {
-  "id": "p-shadow-v2",
-  "name": "影アナイアレーション v2",
+  "id": "p-shadow-saine",
+  "name": "影アナイアレーション（サイネ）",
   "origin": "claude",
   "leaders": [
    "BP05-L02",
    "BP05-L11",
-   "BP05-L14",
+   "BP04-014",
    "BP01-008"
   ],
   "cards": [
@@ -1131,11 +1045,11 @@
     "count": 4
    },
    {
-    "cardNumber": "BP05-070",
+    "cardNumber": "BP04-070",
     "count": 4
    },
    {
-    "cardNumber": "BP05-042",
+    "cardNumber": "BP04-042",
     "count": 4
    },
    {
@@ -1180,9 +1094,11 @@
   ]
  },
  {
-  "id": "p-shadow-smoke",
-  "name": "影アナイアレーション v2 スモーク型",
-  "origin": "claude",
+  "id": "p-shadow-smoke~25583870",
+  "name": "影アナイアレーション v2 スモーク型 改5",
+  "origin": "auto",
+  "parent": "影アナイアレーション v2 スモーク型 改2",
+  "change": "タクティクス：ヒーリングオーブ → ライトシールド ／ 鬼の猛追×2 → クリティカルショット×2",
   "leaders": [
    "BP05-L02",
    "BP05-L11",
@@ -1191,31 +1107,19 @@
   ],
   "cards": [
    {
-    "cardNumber": "BP04-038",
+    "cardNumber": "BP01-034",
     "count": 4
    },
    {
-    "cardNumber": "BP05-049",
-    "count": 4
+    "cardNumber": "BP01-036",
+    "count": 2
    },
    {
-    "cardNumber": "BP05-064",
-    "count": 4
+    "cardNumber": "BP01-046",
+    "count": 2
    },
    {
-    "cardNumber": "BP05-036",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP05-070",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP05-042",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP05-059",
+    "cardNumber": "BP01-070",
     "count": 4
    },
    {
@@ -1223,118 +1127,48 @@
     "count": 2
    },
    {
-    "cardNumber": "ST01-009",
+    "cardNumber": "BP04-038",
     "count": 4
-   },
-   {
-    "cardNumber": "BP03-032",
-    "count": 2
    },
    {
     "cardNumber": "BP05-021",
     "count": 4
    },
    {
-    "cardNumber": "BP01-070",
+    "cardNumber": "BP05-036",
     "count": 4
    },
    {
-    "cardNumber": "BP01-034",
+    "cardNumber": "BP05-042",
     "count": 4
    },
    {
-    "cardNumber": "BP01-036",
-    "count": 2
+    "cardNumber": "BP05-049",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP05-059",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP05-064",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP05-070",
+    "count": 4
+   },
+   {
+    "cardNumber": "ST01-009",
+    "count": 4
    }
   ],
   "tactics": [
    "BP04-073",
    "BP05-076",
-   "BP02-079",
+   "ST02-023",
    "BP03-074",
    "BP05-078"
-  ]
- },
- {
-  "id": "p-shadow-shield~56445305",
-  "name": "影アナイアレーション v2 盾型 改4",
-  "origin": "auto",
-  "parent": "影アナイアレーション v2 盾型 改2",
-  "change": "鬼の猛追×2 → パン売りの少女×2 ／ 巧みな裏取り×2 → ゾーン状態×2",
-  "leaders": [
-   "BP05-L02",
-   "BP05-L11",
-   "BP05-L14",
-   "BP01-008"
-  ],
-  "cards": [
-   {
-    "cardNumber": "BP01-034",
-    "count": 2
-   },
-   {
-    "cardNumber": "BP01-036",
-    "count": 2
-   },
-   {
-    "cardNumber": "BP01-070",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP01-081",
-    "count": 2
-   },
-   {
-    "cardNumber": "BP04-033",
-    "count": 2
-   },
-   {
-    "cardNumber": "BP04-038",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP05-021",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP05-036",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP05-042",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP05-049",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP05-059",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP05-064",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP05-070",
-    "count": 4
-   },
-   {
-    "cardNumber": "ST01-009",
-    "count": 4
-   },
-   {
-    "cardNumber": "ST01-014",
-    "count": 2
-   }
-  ],
-  "tactics": [
-   "BP04-073",
-   "BP01-095",
-   "BP02-079",
-   "BP03-074",
-   "BP04-078"
   ]
  },
  {
@@ -1502,6 +1336,324 @@
   ]
  },
  {
+  "id": "p-shadow-shield~19869944",
+  "name": "影アナイアレーション v2 盾型 改8",
+  "origin": "auto",
+  "parent": "影アナイアレーション v2 盾型 改1",
+  "change": "強さの証明×2 → インパクトショット×2 ／ 強さの証明×2 → マシンガントーク×2",
+  "leaders": [
+   "BP05-L02",
+   "BP05-L11",
+   "BP05-L14",
+   "BP01-008"
+  ],
+  "cards": [
+   {
+    "cardNumber": "BP01-034",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP01-036",
+    "count": 2
+   },
+   {
+    "cardNumber": "BP01-070",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP01-081",
+    "count": 2
+   },
+   {
+    "cardNumber": "BP02-040",
+    "count": 2
+   },
+   {
+    "cardNumber": "BP03-032",
+    "count": 2
+   },
+   {
+    "cardNumber": "BP04-038",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP05-021",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP05-036",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP05-042",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP05-049",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP05-059",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP05-064",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP05-070",
+    "count": 4
+   },
+   {
+    "cardNumber": "ST02-007",
+    "count": 2
+   }
+  ],
+  "tactics": [
+   "BP04-073",
+   "BP01-095",
+   "BP02-079",
+   "BP03-074",
+   "BP04-078"
+  ]
+ },
+ {
+  "id": "p-shadow-shield~56445305",
+  "name": "影アナイアレーション v2 盾型 改4",
+  "origin": "auto",
+  "parent": "影アナイアレーション v2 盾型 改2",
+  "change": "鬼の猛追×2 → パン売りの少女×2 ／ 巧みな裏取り×2 → ゾーン状態×2",
+  "leaders": [
+   "BP05-L02",
+   "BP05-L11",
+   "BP05-L14",
+   "BP01-008"
+  ],
+  "cards": [
+   {
+    "cardNumber": "BP01-034",
+    "count": 2
+   },
+   {
+    "cardNumber": "BP01-036",
+    "count": 2
+   },
+   {
+    "cardNumber": "BP01-070",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP01-081",
+    "count": 2
+   },
+   {
+    "cardNumber": "BP04-033",
+    "count": 2
+   },
+   {
+    "cardNumber": "BP04-038",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP05-021",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP05-036",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP05-042",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP05-049",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP05-059",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP05-064",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP05-070",
+    "count": 4
+   },
+   {
+    "cardNumber": "ST01-009",
+    "count": 4
+   },
+   {
+    "cardNumber": "ST01-014",
+    "count": 2
+   }
+  ],
+  "tactics": [
+   "BP04-073",
+   "BP01-095",
+   "BP02-079",
+   "BP03-074",
+   "BP04-078"
+  ]
+ },
+ {
+  "id": "p-shadow-smoke~85412159",
+  "name": "影アナイアレーション v2 スモーク型 改1",
+  "origin": "auto",
+  "parent": "影アナイアレーション v2 スモーク型",
+  "change": "喧嘩上等×2 → 大旋風×2",
+  "leaders": [
+   "BP05-L02",
+   "BP05-L11",
+   "BP05-L14",
+   "BP01-008"
+  ],
+  "cards": [
+   {
+    "cardNumber": "BP01-034",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP01-036",
+    "count": 2
+   },
+   {
+    "cardNumber": "BP01-070",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP03-032",
+    "count": 2
+   },
+   {
+    "cardNumber": "BP04-038",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP04-039",
+    "count": 2
+   },
+   {
+    "cardNumber": "BP05-021",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP05-036",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP05-042",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP05-049",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP05-059",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP05-064",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP05-070",
+    "count": 4
+   },
+   {
+    "cardNumber": "ST01-009",
+    "count": 4
+   }
+  ],
+  "tactics": [
+   "BP04-073",
+   "BP05-076",
+   "BP02-079",
+   "BP03-074",
+   "BP05-078"
+  ]
+ },
+ {
+  "id": "p-shadow-badge",
+  "name": "影アナイアレーション v2 バッジ・ビーコン型",
+  "origin": "claude",
+  "leaders": [
+   "BP05-L02",
+   "BP05-L11",
+   "BP05-L14",
+   "BP01-008"
+  ],
+  "cards": [
+   {
+    "cardNumber": "BP04-038",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP05-049",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP05-064",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP05-036",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP05-070",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP05-042",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP05-059",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP01-081",
+    "count": 2
+   },
+   {
+    "cardNumber": "ST01-009",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP03-032",
+    "count": 2
+   },
+   {
+    "cardNumber": "BP05-021",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP01-070",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP01-034",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP01-036",
+    "count": 2
+   }
+  ],
+  "tactics": [
+   "BP04-073",
+   "BP05-077",
+   "BP05-078",
+   "BP05-079",
+   "BP03-074"
+  ]
+ },
+ {
   "id": "p-shadow-v2~85968787",
   "name": "影アナイアレーション v2 改1",
   "origin": "auto",
@@ -1584,34 +1736,30 @@
   ]
  },
  {
-  "id": "p-shadow-moka",
-  "name": "影アナイアレーション（もか）",
-  "origin": "claude",
+  "id": "p-shadow-ren-mea",
+  "name": "影アナイアレーション れん・めあ型（0コスドロー16枚）",
+  "origin": "user",
   "leaders": [
-   "BP05-L02",
-   "BP02-009",
+   "BP04-005",
+   "BP05-L11",
    "BP05-L14",
-   "BP01-008"
+   "BP02-002"
   ],
   "cards": [
    {
+    "cardNumber": "BP01-036",
+    "count": 2
+   },
+   {
+    "cardNumber": "BP01-046",
+    "count": 2
+   },
+   {
+    "cardNumber": "BP01-081",
+    "count": 2
+   },
+   {
     "cardNumber": "BP04-038",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP05-049",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP02-062",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP02-034",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP05-070",
     "count": 4
    },
    {
@@ -1623,51 +1771,55 @@
     "count": 4
    },
    {
-    "cardNumber": "BP01-081",
-    "count": 2
+    "cardNumber": "BP05-064",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP05-070",
+    "count": 4
    },
    {
     "cardNumber": "ST01-009",
     "count": 4
    },
    {
-    "cardNumber": "BP03-032",
-    "count": 2
-   },
-   {
-    "cardNumber": "BP05-021",
+    "cardNumber": "BP02-049",
     "count": 4
    },
    {
-    "cardNumber": "BP01-070",
+    "cardNumber": "BP02-021",
     "count": 4
    },
    {
-    "cardNumber": "BP01-034",
+    "cardNumber": "BP04-027",
     "count": 4
    },
    {
-    "cardNumber": "BP01-036",
-    "count": 2
+    "cardNumber": "BP04-055",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP05-036",
+    "count": 4
    }
   ],
   "tactics": [
-   "BP01-092",
-   "BP03-074",
-   "BP02-079",
    "BP04-073",
-   "BP03-073"
+   "BP05-076",
+   "BP03-074",
+   "BP05-078",
+   "BP05-079"
   ]
  },
  {
-  "id": "p-shadow-saine",
-  "name": "影アナイアレーション（サイネ）",
+  "id": "p-shadow-nazuna",
+  "name": "影アナイアレーション（なずな・ttt）",
   "origin": "claude",
   "leaders": [
    "BP05-L02",
    "BP05-L11",
-   "BP04-014",
-   "BP01-008"
+   "ST01-004",
+   "BP05-L08"
   ],
   "cards": [
    {
@@ -1687,11 +1839,11 @@
     "count": 4
    },
    {
-    "cardNumber": "BP04-070",
+    "cardNumber": "BP01-086",
     "count": 4
    },
    {
-    "cardNumber": "BP04-042",
+    "cardNumber": "BP01-050",
     "count": 4
    },
    {
@@ -1699,8 +1851,16 @@
     "count": 4
    },
    {
-    "cardNumber": "BP01-081",
+    "cardNumber": "BP05-058",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP05-030",
     "count": 2
+   },
+   {
+    "cardNumber": "BP01-081",
+    "count": 4
    },
    {
     "cardNumber": "ST01-009",
@@ -1708,23 +1868,11 @@
    },
    {
     "cardNumber": "BP03-032",
-    "count": 2
+    "count": 4
    },
    {
     "cardNumber": "BP05-021",
     "count": 4
-   },
-   {
-    "cardNumber": "BP01-070",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP01-034",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP01-036",
-    "count": 2
    }
   ],
   "tactics": [
@@ -1836,82 +1984,6 @@
   ]
  },
  {
-  "id": "p-shadow-burn",
-  "name": "影バーン",
-  "origin": "claude",
-  "leaders": [
-   "BP05-L02",
-   "BP01-008",
-   "BP02-009",
-   "BP04-014"
-  ],
-  "cards": [
-   {
-    "cardNumber": "BP04-038",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP05-059",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP05-049",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP01-070",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP02-062",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP04-070",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP05-021",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP01-034",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP02-034",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP04-042",
-    "count": 2
-   },
-   {
-    "cardNumber": "BP01-081",
-    "count": 2
-   },
-   {
-    "cardNumber": "ST01-009",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP01-036",
-    "count": 2
-   },
-   {
-    "cardNumber": "BP03-032",
-    "count": 4
-   }
-  ],
-  "tactics": [
-   "BP01-092",
-   "BP03-074",
-   "BP02-079",
-   "BP04-073",
-   "BP03-073"
-  ]
- },
- {
   "id": "p-burn4",
   "name": "4色バーン",
   "origin": "claude",
@@ -1984,14 +2056,14 @@
   ]
  },
  {
-  "id": "p-shadow-nazuna",
-  "name": "影アナイアレーション（なずな・ttt）",
+  "id": "p-shadow-burn",
+  "name": "影バーン",
   "origin": "claude",
   "leaders": [
    "BP05-L02",
-   "BP05-L11",
-   "ST01-004",
-   "BP05-L08"
+   "BP01-008",
+   "BP02-009",
+   "BP04-014"
   ],
   "cards": [
    {
@@ -1999,51 +2071,55 @@
     "count": 4
    },
    {
-    "cardNumber": "BP05-049",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP05-064",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP05-036",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP01-086",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP01-050",
-    "count": 4
-   },
-   {
     "cardNumber": "BP05-059",
     "count": 4
    },
    {
-    "cardNumber": "BP05-058",
+    "cardNumber": "BP05-049",
     "count": 4
    },
    {
-    "cardNumber": "BP05-030",
+    "cardNumber": "BP01-070",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP02-062",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP04-070",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP05-021",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP01-034",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP02-034",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP04-042",
     "count": 2
    },
    {
     "cardNumber": "BP01-081",
-    "count": 4
+    "count": 2
    },
    {
     "cardNumber": "ST01-009",
     "count": 4
    },
    {
-    "cardNumber": "BP03-032",
-    "count": 4
+    "cardNumber": "BP01-036",
+    "count": 2
    },
    {
-    "cardNumber": "BP05-021",
+    "cardNumber": "BP03-032",
     "count": 4
    }
   ],
@@ -2128,32 +2204,16 @@
   ]
  },
  {
-  "id": "p-shadow-badge",
-  "name": "影アナイアレーション v2 バッジ・ビーコン型",
-  "origin": "claude",
+  "id": "p-doubledown",
+  "name": "ダブルダウンテスト改",
+  "origin": "user",
   "leaders": [
-   "BP05-L02",
-   "BP05-L11",
    "BP05-L14",
-   "BP01-008"
+   "BP02-010",
+   "BP05-L10",
+   "BP05-L09"
   ],
   "cards": [
-   {
-    "cardNumber": "BP04-038",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP05-049",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP05-064",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP05-036",
-    "count": 4
-   },
    {
     "cardNumber": "BP05-070",
     "count": 4
@@ -2163,44 +2223,216 @@
     "count": 4
    },
    {
+    "cardNumber": "BP05-063",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP05-035",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP05-062",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP05-034",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP02-035",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP02-063",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP02-031",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP05-038",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP01-037",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP02-039",
+    "count": 1
+   },
+   {
+    "cardNumber": "ST02-011",
+    "count": 2
+   },
+   {
+    "cardNumber": "BP03-040",
+    "count": 3
+   }
+  ],
+  "tactics": [
+   "BP02-079",
+   "BP04-073",
+   "BP02-074",
+   "BP02-075",
+   "BP04-075"
+  ]
+ },
+ {
+  "id": "p-n-sumire",
+  "origin": "field",
+  "name": "記事：すみれ（あかり・らむね・とおこ・すみれ）",
+  "leaders": [
+   "BP04-003",
+   "BP04-006",
+   "BP04-012",
+   "BP05-L14"
+  ],
+  "cards": [
+   {
+    "cardNumber": "BP05-024",
+    "count": 4
+   },
+   {
     "cardNumber": "BP05-059",
     "count": 4
    },
    {
-    "cardNumber": "BP01-081",
-    "count": 2
-   },
-   {
-    "cardNumber": "ST01-009",
+    "cardNumber": "BP04-022",
     "count": 4
    },
    {
-    "cardNumber": "BP03-032",
-    "count": 2
-   },
-   {
-    "cardNumber": "BP05-021",
+    "cardNumber": "BP04-028",
     "count": 4
    },
    {
-    "cardNumber": "BP01-070",
+    "cardNumber": "BP04-037",
     "count": 4
    },
    {
-    "cardNumber": "BP01-034",
+    "cardNumber": "BP05-042",
     "count": 4
+   },
+   {
+    "cardNumber": "BP04-050",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP04-056",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP04-065",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP05-070",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP01-028",
+    "count": 1
    },
    {
     "cardNumber": "BP01-036",
+    "count": 3
+   },
+   {
+    "cardNumber": "BP02-054",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP04-053",
     "count": 2
    }
   ],
   "tactics": [
-   "BP04-073",
-   "BP05-077",
+   "BP03-079",
+   "BP04-079",
+   "BP04-076",
    "BP05-078",
-   "BP05-079",
-   "BP03-074"
+   "BP05-079"
+  ]
+ },
+ {
+  "id": "p-aria",
+  "name": "アリア・クレイジーバースト",
+  "origin": "field",
+  "leaders": [
+   "BP01-016",
+   "ST01-003",
+   "BP05-L13",
+   "BP04-010"
+  ],
+  "cards": [
+   {
+    "cardNumber": "BP01-045",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP01-052",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP02-031",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP05-038",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP04-063",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP01-085",
+    "count": 4
+   },
+   {
+    "cardNumber": "ST02-015",
+    "count": 1
+   },
+   {
+    "cardNumber": "BP01-088",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP04-035",
+    "count": 3
+   },
+   {
+    "cardNumber": "BP01-049",
+    "count": 4
+   },
+   {
+    "cardNumber": "ST02-011",
+    "count": 3
+   },
+   {
+    "cardNumber": "BP04-040",
+    "count": 2
+   },
+   {
+    "cardNumber": "ST01-009",
+    "count": 3
+   },
+   {
+    "cardNumber": "BP03-040",
+    "count": 2
+   },
+   {
+    "cardNumber": "BP05-069",
+    "count": 4
+   }
+  ],
+  "tactics": [
+   "BP02-079",
+   "BP01-094",
+   "BP01-092",
+   "BP04-073",
+   "BP03-073"
   ]
  },
  {
@@ -2324,235 +2556,79 @@
   ]
  },
  {
-  "id": "p-doubledown",
-  "name": "ダブルダウンテスト改",
+  "id": "p-assault-2nd",
+  "name": "アサルトストーム（2026/08/09準優勝）",
   "origin": "user",
   "leaders": [
-   "BP05-L14",
-   "BP02-010",
-   "BP05-L10",
-   "BP05-L09"
+   "ST02-002",
+   "BP01-003",
+   "BP01-016",
+   "BP03-004"
   ],
   "cards": [
    {
-    "cardNumber": "BP05-070",
+    "cardNumber": "BP01-025",
     "count": 4
    },
    {
-    "cardNumber": "BP05-042",
+    "cardNumber": "BP01-061",
     "count": 4
    },
    {
-    "cardNumber": "BP05-063",
+    "cardNumber": "BP01-136",
     "count": 4
    },
    {
-    "cardNumber": "BP05-035",
+    "cardNumber": "BP02-068",
     "count": 4
    },
    {
-    "cardNumber": "BP05-062",
+    "cardNumber": "BP01-018",
     "count": 4
    },
    {
-    "cardNumber": "BP05-034",
+    "cardNumber": "BP01-023",
     "count": 4
    },
    {
-    "cardNumber": "BP02-035",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP02-063",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP02-031",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP05-038",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP01-037",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP02-039",
-    "count": 1
-   },
-   {
-    "cardNumber": "ST02-011",
+    "cardNumber": "BP04-114",
     "count": 2
    },
    {
-    "cardNumber": "BP03-040",
-    "count": 3
-   }
-  ],
-  "tactics": [
-   "BP02-079",
-   "BP04-073",
-   "BP02-074",
-   "BP02-075",
-   "BP04-075"
-  ]
- },
- {
-  "id": "p-aria",
-  "name": "アリア・クレイジーバースト",
-  "origin": "field",
-  "leaders": [
-   "BP01-016",
-   "ST01-003",
-   "BP05-L13",
-   "BP04-010"
-  ],
-  "cards": [
-   {
-    "cardNumber": "BP01-045",
+    "cardNumber": "BP03-051",
     "count": 4
-   },
-   {
-    "cardNumber": "BP01-052",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP02-031",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP05-038",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP04-063",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP01-085",
-    "count": 4
-   },
-   {
-    "cardNumber": "ST02-015",
-    "count": 1
    },
    {
     "cardNumber": "BP01-088",
     "count": 4
    },
    {
-    "cardNumber": "BP04-035",
+    "cardNumber": "BP01-059",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP03-023",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP03-106",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP03-018",
     "count": 3
    },
    {
-    "cardNumber": "BP01-049",
-    "count": 4
-   },
-   {
-    "cardNumber": "ST02-011",
-    "count": 3
-   },
-   {
-    "cardNumber": "BP04-040",
-    "count": 2
-   },
-   {
-    "cardNumber": "ST01-009",
-    "count": 3
-   },
-   {
-    "cardNumber": "BP03-040",
-    "count": 2
-   },
-   {
-    "cardNumber": "BP05-069",
-    "count": 4
-   }
-  ],
-  "tactics": [
-   "BP02-079",
-   "BP01-094",
-   "BP01-092",
-   "BP04-073",
-   "BP03-073"
-  ]
- },
- {
-  "id": "p-n-sumire",
-  "origin": "field",
-  "name": "記事：すみれ（あかり・らむね・とおこ・すみれ）",
-  "leaders": [
-   "BP04-003",
-   "BP04-006",
-   "BP04-012",
-   "BP05-L14"
-  ],
-  "cards": [
-   {
-    "cardNumber": "BP05-024",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP05-059",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP04-022",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP04-028",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP04-037",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP05-042",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP04-050",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP04-056",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP04-065",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP05-070",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP01-028",
+    "cardNumber": "BP02-018",
     "count": 1
-   },
-   {
-    "cardNumber": "BP01-036",
-    "count": 3
-   },
-   {
-    "cardNumber": "BP02-054",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP04-053",
-    "count": 2
    }
   ],
   "tactics": [
-   "BP03-079",
-   "BP04-079",
-   "BP04-076",
-   "BP05-078",
-   "BP05-079"
+   "BP04-075",
+   "BP04-073",
+   "BP03-074",
+   "BP03-075",
+   "BP03-079"
   ]
  },
  {
@@ -2633,82 +2709,6 @@
    {
     "cardNumber": "BP02-068",
     "count": 4
-   }
-  ],
-  "tactics": [
-   "BP04-075",
-   "BP04-073",
-   "BP03-074",
-   "BP03-075",
-   "BP03-079"
-  ]
- },
- {
-  "id": "p-assault-2nd",
-  "name": "アサルトストーム（2026/08/09準優勝）",
-  "origin": "user",
-  "leaders": [
-   "ST02-002",
-   "BP01-003",
-   "BP01-016",
-   "BP03-004"
-  ],
-  "cards": [
-   {
-    "cardNumber": "BP01-025",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP01-061",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP01-136",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP02-068",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP01-018",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP01-023",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP04-114",
-    "count": 2
-   },
-   {
-    "cardNumber": "BP03-051",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP01-088",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP01-059",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP03-023",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP03-106",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP03-018",
-    "count": 3
-   },
-   {
-    "cardNumber": "BP02-018",
-    "count": 1
    }
   ],
   "tactics": [
@@ -2816,82 +2816,6 @@
   ]
  },
  {
-  "id": "p-zero",
-  "name": "新０コス",
-  "origin": "user",
-  "leaders": [
-   "BP05-L14",
-   "BP05-L01",
-   "BP03-006",
-   "BP05-L11"
-  ],
-  "cards": [
-   {
-    "cardNumber": "BP05-020",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP05-048",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP05-024",
-    "count": 2
-   },
-   {
-    "cardNumber": "BP05-070",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP05-042",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP05-064",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP05-036",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP03-028",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP03-056",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP05-059",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP04-106",
-    "count": 2
-   },
-   {
-    "cardNumber": "BP01-028",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP02-033",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP02-054",
-    "count": 2
-   }
-  ],
-  "tactics": [
-   "BP04-073",
-   "BP04-076",
-   "BP02-074",
-   "BP02-075",
-   "ST01-019"
-  ]
- },
- {
   "id": "p-ysplash",
   "name": "最強イエロー 赤1タッチ",
   "origin": "field",
@@ -2992,60 +2916,16 @@
   ]
  },
  {
-  "id": "p-n-dd-kohaku",
-  "origin": "field",
-  "name": "記事：ダブルダウン（れん・つな・こはく・のあ）",
+  "id": "p-zero",
+  "name": "新０コス",
+  "origin": "user",
   "leaders": [
-   "BP02-002",
-   "BP03-015",
+   "BP05-L14",
    "BP05-L01",
-   "BP05-L10"
+   "BP03-006",
+   "BP05-L11"
   ],
   "cards": [
-   {
-    "cardNumber": "BP05-031",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP05-059",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP02-021",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP03-043",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP05-035",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP02-049",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP03-071",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP05-063",
-    "count": 4
-   },
-   {
-    "cardNumber": "ST01-009",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP02-068",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP05-060",
-    "count": 2
-   },
    {
     "cardNumber": "BP05-020",
     "count": 4
@@ -3053,14 +2933,62 @@
    {
     "cardNumber": "BP05-048",
     "count": 4
+   },
+   {
+    "cardNumber": "BP05-024",
+    "count": 2
+   },
+   {
+    "cardNumber": "BP05-070",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP05-042",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP05-064",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP05-036",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP03-028",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP03-056",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP05-059",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP04-106",
+    "count": 2
+   },
+   {
+    "cardNumber": "BP01-028",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP02-033",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP02-054",
+    "count": 2
    }
   ],
   "tactics": [
-   "BP03-080",
-   "BP01-089",
-   "BP01-092",
-   "BP01-095",
-   "BP05-078"
+   "BP04-073",
+   "BP04-076",
+   "BP02-074",
+   "BP02-075",
+   "ST01-019"
   ]
  },
  {
@@ -3240,6 +3168,78 @@
   ]
  },
  {
+  "id": "p-n-dd-kohaku",
+  "origin": "field",
+  "name": "記事：ダブルダウン（れん・つな・こはく・のあ）",
+  "leaders": [
+   "BP02-002",
+   "BP03-015",
+   "BP05-L01",
+   "BP05-L10"
+  ],
+  "cards": [
+   {
+    "cardNumber": "BP05-031",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP05-059",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP02-021",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP03-043",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP05-035",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP02-049",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP03-071",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP05-063",
+    "count": 4
+   },
+   {
+    "cardNumber": "ST01-009",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP02-068",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP05-060",
+    "count": 2
+   },
+   {
+    "cardNumber": "BP05-020",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP05-048",
+    "count": 4
+   }
+  ],
+  "tactics": [
+   "BP03-080",
+   "BP01-089",
+   "BP01-092",
+   "BP01-095",
+   "BP05-078"
+  ]
+ },
+ {
   "id": "p-n-dd-akari",
   "origin": "field",
   "name": "記事：ダブルダウン（れん・つな・あかり・のあ）",
@@ -3312,74 +3312,74 @@
   ]
  },
  {
-  "id": "p-t-apexdd",
+  "id": "p-t-hazard",
   "origin": "field",
-  "name": "トレコロ：頂点DD",
+  "name": "トレコロ：ハザード極致",
   "leaders": [
-   "BP05-L09",
-   "BP05-L10",
-   "BP05-L13",
-   "BP05-L14"
+   "BP01-003",
+   "BP05-L04",
+   "ST02-002",
+   "BP05-L16"
   ],
   "cards": [
    {
-    "cardNumber": "BP05-031",
+    "cardNumber": "BP05-017",
     "count": 4
    },
    {
-    "cardNumber": "BP05-038",
+    "cardNumber": "BP05-045",
     "count": 4
    },
    {
-    "cardNumber": "BP05-033",
+    "cardNumber": "BP01-023",
     "count": 4
    },
    {
-    "cardNumber": "BP05-034",
+    "cardNumber": "BP01-025",
     "count": 4
    },
    {
-    "cardNumber": "BP05-035",
+    "cardNumber": "BP05-018",
     "count": 4
    },
    {
-    "cardNumber": "BP05-040",
+    "cardNumber": "BP05-023",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP05-044",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP01-059",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP01-061",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP02-047",
     "count": 2
    },
    {
-    "cardNumber": "BP05-041",
+    "cardNumber": "BP05-051",
     "count": 4
    },
    {
-    "cardNumber": "BP05-042",
+    "cardNumber": "BP02-068",
     "count": 4
    },
    {
-    "cardNumber": "BP05-062",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP05-063",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP05-068",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP05-069",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP05-070",
+    "cardNumber": "BP05-072",
     "count": 4
    }
   ],
   "tactics": [
-   "BP02-078",
+   "BP01-089",
+   "BP01-091",
    "BP03-080",
-   "BP05-073",
-   "BP05-074",
+   "BP05-078",
    "BP05-079"
   ]
  },
@@ -3456,74 +3456,74 @@
   ]
  },
  {
-  "id": "p-t-hazard",
+  "id": "p-t-apexdd",
   "origin": "field",
-  "name": "トレコロ：ハザード極致",
+  "name": "トレコロ：頂点DD",
   "leaders": [
-   "BP01-003",
-   "BP05-L04",
-   "ST02-002",
-   "BP05-L16"
+   "BP05-L09",
+   "BP05-L10",
+   "BP05-L13",
+   "BP05-L14"
   ],
   "cards": [
    {
-    "cardNumber": "BP05-017",
+    "cardNumber": "BP05-031",
     "count": 4
    },
    {
-    "cardNumber": "BP05-045",
+    "cardNumber": "BP05-038",
     "count": 4
    },
    {
-    "cardNumber": "BP01-023",
+    "cardNumber": "BP05-033",
     "count": 4
    },
    {
-    "cardNumber": "BP01-025",
+    "cardNumber": "BP05-034",
     "count": 4
    },
    {
-    "cardNumber": "BP05-018",
+    "cardNumber": "BP05-035",
     "count": 4
    },
    {
-    "cardNumber": "BP05-023",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP05-044",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP01-059",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP01-061",
-    "count": 4
-   },
-   {
-    "cardNumber": "BP02-047",
+    "cardNumber": "BP05-040",
     "count": 2
    },
    {
-    "cardNumber": "BP05-051",
+    "cardNumber": "BP05-041",
     "count": 4
    },
    {
-    "cardNumber": "BP02-068",
+    "cardNumber": "BP05-042",
     "count": 4
    },
    {
-    "cardNumber": "BP05-072",
+    "cardNumber": "BP05-062",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP05-063",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP05-068",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP05-069",
+    "count": 4
+   },
+   {
+    "cardNumber": "BP05-070",
     "count": 4
    }
   ],
   "tactics": [
-   "BP01-089",
-   "BP01-091",
+   "BP02-078",
    "BP03-080",
-   "BP05-078",
+   "BP05-073",
+   "BP05-074",
    "BP05-079"
   ]
  },
